@@ -1,0 +1,23 @@
+﻿  源.cpp
+D:\three level program -ISBN\Project1\Project1\源.cpp(134,23): warning C4267: “初始化”: 从“size_t”转换到“int”，可能丢失数据
+D:\three level program -ISBN\Project1\Project1\源.cpp(237,35): warning C4244: “参数”: 从“double”转换到“_Tp”，可能丢失数据
+D:\three level program -ISBN\Project1\Project1\源.cpp(237,35): warning C4244:         with
+D:\three level program -ISBN\Project1\Project1\源.cpp(237,35): warning C4244:         [
+D:\three level program -ISBN\Project1\Project1\源.cpp(237,35): warning C4244:             _Tp=int
+D:\three level program -ISBN\Project1\Project1\源.cpp(237,35): warning C4244:         ]
+D:\three level program -ISBN\Project1\Project1\源.cpp(320,50): warning C4244: “参数”: 从“double”转换到“_Tp”，可能丢失数据
+D:\three level program -ISBN\Project1\Project1\源.cpp(320,50): warning C4244:         with
+D:\three level program -ISBN\Project1\Project1\源.cpp(320,50): warning C4244:         [
+D:\three level program -ISBN\Project1\Project1\源.cpp(320,50): warning C4244:             _Tp=int
+D:\three level program -ISBN\Project1\Project1\源.cpp(320,50): warning C4244:         ]
+D:\three level program -ISBN\Project1\Project1\源.cpp(320,43): warning C4244: “参数”: 从“double”转换到“_Tp”，可能丢失数据
+D:\three level program -ISBN\Project1\Project1\源.cpp(320,43): warning C4244:         with
+D:\three level program -ISBN\Project1\Project1\源.cpp(320,43): warning C4244:         [
+D:\three level program -ISBN\Project1\Project1\源.cpp(320,43): warning C4244:             _Tp=int
+D:\three level program -ISBN\Project1\Project1\源.cpp(320,43): warning C4244:         ]
+  正在生成代码
+  7 of 637 functions ( 1.1%) were compiled, the rest were copied from previous compilation.
+    4 functions were new in current compilation
+    21 functions had inline decision re-evaluated but remain unchanged
+  已完成代码的生成
+  Project1.vcxproj -> D:\three level program -ISBN\Project1\x64\Release\Project1.exe
